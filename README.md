@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development continues in [`packages/secret-scanner`](https://github.com/GuardBee/guardbee-mcp/tree/main/packages/secret-scanner) in the [GuardBee/guardbee-mcp](https://github.com/GuardBee/guardbee-mcp) monorepo, published as [`@guardbee/mcp-secret-scanner`](https://www.npmjs.com/package/@guardbee/mcp-secret-scanner). Issues, releases and security fixes are there; this copy is not updated.
+
 # @guardbee/mcp-secret-scanner
 
 [![npm version](https://img.shields.io/npm/v/@guardbee/mcp-secret-scanner.svg)](https://www.npmjs.com/package/@guardbee/mcp-secret-scanner)
